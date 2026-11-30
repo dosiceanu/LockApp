@@ -1,7 +1,7 @@
 # Installing LockTime on your Galaxy S23 (USB cable)
 
 You need: the S23, a USB-C cable that carries data, and this Mac.
-The app file is `LockTime.apk` in this folder.
+The app file is `LockTime.apk`. Download it from the [latest release](https://github.com/dosiceanu/LockApp/releases/latest) and put it in the folder where you run the commands below. You can also build it yourself (see the README).
 
 ## 1. Turn on USB debugging on the phone (one time)
 
