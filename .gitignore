@@ -1,0 +1,18 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+app/build/
+
+# Machine-specific
+local.properties
+.idea/
+*.iml
+.DS_Store
+
+# Build outputs (attach APKs to a GitHub release instead)
+*.apk
+*.aab
+
+# Agent scratch
+.superpowers/

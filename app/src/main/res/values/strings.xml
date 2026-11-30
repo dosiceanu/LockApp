@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LockTime</string>
+    <string name="accessibility_description">LockTime watches which app is opened so it can apply the limits you set. It only reads app names, never what is on the screen.</string>
+</resources>
